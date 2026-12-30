@@ -1,0 +1,17 @@
+{
+  "name": "qa-k6-demo",
+  "version": "1.0.0",
+  "description": "Performance testing demo with k6: smoke, load and stress tests against a local API with a known capacity limit.",
+  "author": "Josué Guerrero Murillo",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server/api.js",
+    "test:smoke": "node scripts/run.js smoke",
+    "test:load": "node scripts/run.js load",
+    "test:stress": "node scripts/run.js stress",
+    "test:gates": "node scripts/verify-gates.js"
+  }
+}
